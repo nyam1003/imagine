@@ -6,7 +6,7 @@ Website: [http://www.nyam.pe.kr](http://www.nyam.pe.kr)
 ## Features
 * View and save image/animation files with very fast speed
 * Support for numerous image/animation file formats:
-  - ANI, ANM, AVIF, BMP, BPG, CDR, CLIP, CLP, CUR, DCM, DCX, DDS, DPX, EMF,
+  - AF, ANI, ANM, AVIF, BMP, BPG, CDR, CLIP, CLP, CUR, DCM, DCX, DDS, DPX, EMF,
     EXR, FF, FLC, FLI, FLIF, GIF, HDP, HDR, HEIF, ICL, ICNS, ICO, JBG, JNG,
     JP2, JPC, JPG, JXL, KRA, KTX, LBM, MAC, MBM, MNG, MPO, ORA, PAM, PBM, PCD,
     PCX, PDN, PFM, PGM, PIC, PNG, PPM, PSB, PSD, PSP, QOI, RAS, RLA, RLE, SGI,
